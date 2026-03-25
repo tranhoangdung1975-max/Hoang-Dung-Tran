@@ -1,0 +1,11 @@
+field,n,discrepancies_k,agreement,agreement_CI95_low,agreement_CI95_high,error_rate,error_upper95_one_sided
+CC_primary,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+O_primary,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+PW_primary,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+P_tier,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+M_tier,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+ToxinRisk,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+SafetySignals,80.0,0.0,1.0,0.9549359649323077,1.0,0.0,0.03675419777998234
+,,,,,,,
+NOTE (time log): ActionLog times reflect when audit outcomes were recorded and do not capture total review time.,,,,,,,
+NOTE (Addendum10 hardcases): Page-level anchors for PW/M-tier were populated from the audited full texts; no dataset counts were changed.,,,,,,,

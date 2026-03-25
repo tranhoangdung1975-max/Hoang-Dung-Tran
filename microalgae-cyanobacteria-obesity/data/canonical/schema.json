@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "technical_freeze_v17_manifest_public",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "screen_id": {
+        "type": "string"
+      },
+      "doi": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "pmid": {
+        "type": [
+          "string",
+          "number",
+          "null"
+        ]
+      },
+      "pmcid": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "title": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "year": {
+        "type": [
+          "integer",
+          "number",
+          "null"
+        ]
+      },
+      "first_author": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "eligibility_decision": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "retrieval_status": {
+        "type": "string"
+      },
+      "full_text_exclusion_code": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "payload_readability": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "source_materialization_class": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "official_pmc_route_class": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "official_pmc_route_eligible": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "official_pmc_primary_materialization_status": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "official_pmc_followup_materialization_status": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "final_official_pmc_routes_attempted": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "final_official_pmc_payload_accepted": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "final_official_pmc_decision": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "residual_unreadable_flag": {
+        "type": [
+          "boolean",
+          "null"
+        ]
+      },
+      "residual_unreadable_bucket": {
+        "type": [
+          "string",
+          "null"
+        ]
+      }
+    },
+    "required": [
+      "screen_id",
+      "retrieval_status",
+      "residual_unreadable_flag"
+    ]
+  }
+}

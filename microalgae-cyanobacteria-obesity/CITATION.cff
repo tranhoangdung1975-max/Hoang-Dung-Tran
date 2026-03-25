@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "Microalgae and Cyanobacteria in the Obesity Evidence Landscape: A PRISMA-ScR Scoping Review with Mechanistic and Safety Mapping"
+type: software
+version: 0.5.1
+date-released: 2026-03-25
+repository-code: "GITHUB_URL_PENDING"
+authors:
+  - family-names: Huynh
+    given-names: Quoc-Phong
+  - family-names: Quan
+    given-names: Quoc-Dang
+    orcid: "https://orcid.org/0000-0001-5919-6114"
+  - family-names: Ho
+    given-names: Viet-The
+    orcid: "https://orcid.org/0000-0003-4863-0530"
+  - family-names: Le
+    given-names: Quang-Tri
+    orcid: "https://orcid.org/0000-0002-2777-0828"
+  - family-names: Nguyen
+    given-names: Phu-Cuong
+  - family-names: Tran
+    given-names: Hoang-Dung
+    orcid: "https://orcid.org/0000-0003-3563-2887"

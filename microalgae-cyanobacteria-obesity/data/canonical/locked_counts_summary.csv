@@ -1,0 +1,15 @@
+metric,value,description,source
+identified_records,106200,Records identified before deduplication,Current manuscript file
+records_screened_title_abstract,91504,Records entering title/abstract screening after deduplication,Current manuscript file
+reports_sought,2651,Reports pursued at full-text stage,Current manuscript file and technical freeze
+reports_retrieved,1715,Reports retrieved in readable form for eligibility assessment,Current manuscript file and technical freeze
+reports_not_retrieved,936,Reports unavailable for eligibility assessment,Current manuscript file and technical freeze
+reports_excluded_full_text,879,Reports excluded at full text,Current manuscript file
+included_studies,836,Included sources of evidence,Current manuscript file and supplement S1
+residual_unreadable_final,16,Final technically unreadable reports remaining after staged recovery attempts,Technical freeze
+official_pmc_route_eligible,81,Reports classified as eligible for official PMC routing,Technical freeze
+accepted_primary_official_pmc_materialization,76,Reports accepted in the primary official PMC materialization pass,Technical freeze
+accepted_followup_official_pmc_materialization,3,Reports accepted in the follow-up official PMC materialization pass,Technical freeze
+parked_not_open_access_automatable,6,Reports parked outside open-access automation scope,Technical freeze
+official_pmc_final_residual_unresolved,2,Final unresolved residuals after official PMC routing,Technical freeze
+other_residual_unreadable_after_v17,8,Other residual unreadable reports remaining at v17,Technical freeze

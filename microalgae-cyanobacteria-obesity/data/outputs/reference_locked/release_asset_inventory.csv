@@ -1,0 +1,12 @@
+asset_type,repo_path,label,status,detail
+supplement,supplements/Supplementary_File_S1_Supplement_Version2.xlsx,Supplementary File S1,included,Exact copy
+supplement,supplements/Supplementary_File_S2_ValidationAudit_Version2_sanitized.xlsx,Supplementary File S2,included,Exact workbook content copied under public release filename
+supplement,supplements/Supplementary_File_S3_Audit80_ActionLog_Version2.csv,Supplementary File S3,included,Exact copy
+supplement,supplements/Supplementary_File_S4_PRISMA-ScR_Checklist_Version2.docx,Supplementary File S4,included,Exact copy
+supplement,supplements/Supplementary_File_S5_MissingnessBias_Report_Version2.xlsx,Supplementary File S5,included,Exact copy
+figure,figures/Figure_1.png,Figure_1,included,Supplied standalone PNG
+figure,figures/Figure_2.png,Figure_2,included,Supplied standalone PNG
+figure,figures/Figure_3.png,Figure_3,included,Supplied standalone PNG
+figure,figures/Figure_4.png,Figure_4,included,Supplied standalone PNG
+figure,figures/Figure_5.png,Figure_5,included,Supplied standalone PNG
+figure,figures/Graphical_Abstract-Biology-Microalgae_and_obesity_Version2.png,Graphical_Abstract,included,Supplied standalone PNG

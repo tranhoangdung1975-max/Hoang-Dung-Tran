@@ -1,0 +1,1 @@
+Code used to regenerate the public repository summaries and validation reports is provided in the reproducibility repository (`scripts/` and `notebooks/`). A persistent repository link will be added at release: `GITHUB_URL_PENDING`. The Zenodo DOI will be added upon deposition: `ZENODO_DOI_PENDING`.

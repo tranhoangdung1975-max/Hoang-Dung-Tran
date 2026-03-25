@@ -1,0 +1,8 @@
+dimension,code,label,count
+population_tier,P1,Human,292
+population_tier,P2,Animal (in vivo),485
+population_tier,P3,In vitro/ex vivo,59
+mechanistic_tier,M0,No qualifying mechanistic endpoints,582
+mechanistic_tier,M1,Associative marker evidence,108
+mechanistic_tier,M2,Pathway-linked marker evidence with tissue context,146
+mechanistic_tier,M3,Causal perturbation-level evidence,0

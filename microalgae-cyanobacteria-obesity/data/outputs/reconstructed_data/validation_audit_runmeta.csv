@@ -1,0 +1,2 @@
+n_records,start_utc,end_utc,duration_seconds,duration_minutes,median_delta_sec,mean_delta_sec,min_delta_sec,max_delta_sec,actions_OK_all,actions_EDIT
+80,2025-12-14T11:36:44+00:00,2025-12-14T11:43:00+00:00,376,6.266666666666667,2,4.759493670886076,1,52,76,4

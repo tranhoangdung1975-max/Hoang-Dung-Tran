@@ -1,0 +1,4 @@
+TA_method,False,True,total,retrieval_rate
+Semi-automated (rule-based triage),309,427,736,0.5801630434782609
+Semi-automated (title + abstract triage),105,65,170,0.3823529411764706
+Semi-automated (title-only triage),522,1223,1745,0.7008595988538682

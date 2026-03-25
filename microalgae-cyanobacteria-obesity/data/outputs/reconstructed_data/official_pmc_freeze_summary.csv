@@ -1,0 +1,6 @@
+metric,value
+official_pmc_route_eligible,81
+accepted_primary_official_pmc_materialization,76
+accepted_followup_official_pmc_materialization,3
+parked_not_open_access_automatable,6
+official_pmc_final_residual_unresolved,2

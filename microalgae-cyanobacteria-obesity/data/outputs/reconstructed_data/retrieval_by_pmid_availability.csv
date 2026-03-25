@@ -1,0 +1,3 @@
+pmid_present,False,True,total,retrieval_rate
+PMID missing,614,717,1331,0.5386927122464312
+PMID present,322,998,1320,0.7560606060606061

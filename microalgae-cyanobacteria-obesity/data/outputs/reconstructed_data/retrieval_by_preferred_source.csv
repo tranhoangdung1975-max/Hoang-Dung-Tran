@@ -1,0 +1,4 @@
+Source_preferred,False,True,total,retrieval_rate
+EuropePMC,43,136,179,0.7597765363128491
+OpenAlex,627,1288,1915,0.6725848563968668
+PubMed,266,291,557,0.5224416517055656

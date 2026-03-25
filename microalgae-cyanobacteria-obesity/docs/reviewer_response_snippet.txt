@@ -1,0 +1,1 @@
+The public repository has been rebuilt as a clean, reviewer-facing reproducibility layer aligned to the current manuscript version and the locked technical freeze. It contains the current supplement set, Figures 1-5, the graphical abstract, public-safe report-level logs, and rerunnable validation scripts, while excluding source full texts and technical payload bundles.
